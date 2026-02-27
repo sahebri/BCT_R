@@ -1,0 +1,13 @@
+# Time Series Analysis
+
+# syntax
+# Timeseries_object_name<-ts(data, start, end, frequency)
+
+snowfall <- c(790, 1170.8, 860.1, 1330.6, 630.4, 911.5, 683.5, 996.6, 783.2, 982, 881.8, 1024)
+
+snowfall_timeseries <- ts(snowfall, start = c(2013, 1), frequency = 12)
+print(snowfall_timeseries)
+png(file = "snowf.png")
+plot(snowfall_timeseries)
+# saving the file
+dev.off()
